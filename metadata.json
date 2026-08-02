@@ -1,0 +1,6 @@
+{
+  "name": "YouTube AI Title Generator",
+  "description": "Professional desktop application for AI-powered YouTube video title, SEO metadata, tags, and description generation with multimodal video analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
